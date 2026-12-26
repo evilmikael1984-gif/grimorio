@@ -1,0 +1,2 @@
+A minha primeira nota em Linux no Termux!.
+
