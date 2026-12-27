@@ -3,10 +3,221 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Grimório</title>
+  <title>O Grimório — Edição Oficial</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      background: radial-gradient(circle at top, #1f1926 0%, #0d0b10 100%);
+      color: #e8e0d5;
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+
+    .container {
+      max-width: 720px;
+      width: 100%;
+      background: rgba(25, 20, 32, 0.92);
+      border: 1px solid #4a3b52;
+      border-radius: 12px;
+      padding: 32px 24px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.7);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #d4af37;
+      border: 1px solid #d4af37;
+      padding: 4px 12px;
+      border-radius: 20px;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #f4e4bc;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      font-style: italic;
+      color: #b5a7c0;
+      font-size: 1.05rem;
+      margin-bottom: 24px;
+    }
+
+    .cover-placeholder {
+      width: 220px;
+      height: 310px;
+      margin: 0 auto 28px;
+      border: 2px solid #d4af37;
+      border-radius: 6px;
+      background: linear-gradient(145deg, #2a1f36, #140f1a);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+      color: #d4af37;
+      font-size: 1.2rem;
+      letter-spacing: 2px;
+    }
+
+    .cover-placeholder span {
+      font-size: 0.8rem;
+      color: #9e8faa;
+      margin-top: 10px;
+      font-style: italic;
+      letter-spacing: 0;
+    }
+
+    .section {
+      text-align: left;
+      margin: 24px 0;
+      padding-top: 20px;
+      border-top: 1px solid #352a3d;
+    }
+
+    .section h2 {
+      color: #d4af37;
+      font-size: 1.3rem;
+      margin-bottom: 12px;
+    }
+
+    .section p {
+      color: #dcd3c6;
+      margin-bottom: 12px;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    ul li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      color: #dcd3c6;
+    }
+
+    ul li::before {
+      content: "✦";
+      color: #d4af37;
+      position: absolute;
+      left: 0;
+    }
+
+    .price-box {
+      margin: 28px 0 18px;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+
+    .price {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #f4e4bc;
+    }
+
+    .price-note {
+      font-size: 0.85rem;
+      color: #a99cb3;
+      margin-top: 4px;
+    }
+
+    .buy-button {
+      display: inline-block;
+      width: 100%;
+      max-width: 340px;
+      padding: 16px 28px;
+      background: linear-gradient(135deg, #d4af37, #b08b22);
+      color: #140f1a;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: bold;
+      font-size: 1.05rem;
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .buy-button:hover {
+      transform: translateY(-2px);
+      opacity: 0.95;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid #352a3d;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 0.8rem;
+      color: #8c7e96;
+    }
+  </style>
 </head>
 <body>
-  <h1>Bem-vindo ao Grimório</h1>
-  <p>O site está online no GitHub Pages!</p>
+  <div class="container">
+    <div class="badge">Edição Digital • PDF</div>
+    <h1>O Grimório</h1>
+    <p class="subtitle">Escreve aqui uma frase curta e marcante sobre o teu livro</p>
+
+    <div class="cover-placeholder">
+      ✦ O GRIMÓRIO ✦
+      <span>(Capa do Livro)</span>
+    </div>
+
+    <div class="section">
+      <h2>Sobre o Livro</h2>
+      <p>
+        Coloca aqui a sinopse do teu grimório. Explica de forma clara e envolvente o que o leitor vai encontrar nas suas páginas e porque esta obra é única.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>O que vais receber</h2>
+      <ul>
+        <li>Acesso imediato ao livro completo em formato PDF</li>
+        <li>Leitura confortável no telemóvel, tablet ou computador</li>
+        <li>Conteúdo exclusivo e protegido</li>
+      </ul>
+    </div>
+
+    <div class="price-box">
+      <div class="price">9,90 €</div>
+      <div class="price-note">Pagamento único • Entrega imediata após a compra</div>
+      <div style="margin-top: 12px; font-size: 0.85rem; color: #c7bad1; line-height: 1.8;">
+        <strong>Valores aproximados noutras moedas:</strong><br>
+        🇧🇷 ~R$ 59,00 &nbsp;•&nbsp; 🇺🇸 ~$10.50 &nbsp;•&nbsp; 🇬🇧 ~£8.30 &nbsp;•&nbsp; 🇨🇭 ~9.30 CHF<br>
+        🇦🇴 ~9.700 Kz &nbsp;•&nbsp; 🇲🇿 ~670 MT &nbsp;•&nbsp; 🇨🇦 ~$14.50 CAD
+      </div>
+      <div style="font-size: 0.75rem; color: #8c7e96; margin-top: 6px;">
+        (A plataforma de pagamento converte automaticamente para a sua moeda local.)
+      </div>
+    </div>
+
+    <!-- Troca o # pelo link real da tua página de pagamento (Payhip, Gumroad, Google Play Livros, etc.) -->
+    <a href="#" class="buy-button">Comprar o Grimório</a>
+
+    <footer>
+      © 2026 O Grimório — Todos os direitos reservados.
+    </footer>
+  </div>
 </body>
 </html>
+
